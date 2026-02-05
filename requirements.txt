@@ -1,0 +1,10 @@
+fastmcp
+uvicorn
+python-dotenv
+streamlit
+pandas
+pypdf
+openai
+google-generativeai
+splitwise
+thefuzz
